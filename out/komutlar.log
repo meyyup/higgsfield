@@ -227,3 +227,11 @@ ffmpeg -i work/ses_k1.m4a -i work/ses_k3.m4a -i assets/ses/tik.wav -i assets/ses
 [k1][k3][tk1][tk2][tk3][kl][rz][m1][m2][m3]amix=inputs=10:normalize=0:duration=longest,apad=whole_dur=60,atrim=0:60[mix]
  -map [mix] -ac 2 -ar 48000 work/ses_mix.wav
 ffmpeg -i work/video_yazili.mp4 -i work/ses_mix.wav -map 0:v -map 1:a -af loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=-27.56:measured_TP=0.76:measured_LRA=12.40:measured_thresh=-38.16:offset=0.05:linear=true,aresample=48000 -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest work/onizleme.mp4
+[2026-12-19T13:42:52] POST https://api.higgsfield.ai/alibaba/qwen-image-3/text-to-image name=kartpostal_illustrasyon out=kartpostal/adaylar/illustrasyon_B.png params={"resolution": "2k", "aspect_ratio": "16:9", "seed": 2202}
+[2026-12-19T13:42:52] POST https://api.higgsfield.ai/alibaba/qwen-image-3/text-to-image name=kartpostal_fotogercek out=kartpostal/adaylar/fotogercek_A.png params={"resolution": "2k", "aspect_ratio": "16:9", "seed": 1101}
+[2026-12-19T13:42:52] POST https://api.higgsfield.ai/alibaba/qwen-image-3/text-to-image name=kartpostal_illustrasyon out=kartpostal/adaylar/illustrasyon_A.png params={"resolution": "2k", "aspect_ratio": "16:9", "seed": 1101}
+[2026-12-19T13:42:52] POST https://api.higgsfield.ai/alibaba/qwen-image-3/text-to-image name=kartpostal_fotogercek out=kartpostal/adaylar/fotogercek_B.png params={"resolution": "2k", "aspect_ratio": "16:9", "seed": 2202}
+[2026-12-19T13:44:15] DOWNLOAD https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-853a-7529-8e9e-f0986f2300dd/b8c3a8dd-4124-4382-b7f1-4c91fd358409.png -> kartpostal/adaylar/illustrasyon_A.png
+[2026-12-19T13:44:35] DOWNLOAD https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-8524-7a82-96b0-be8bd176ffbe/16cfbf96-d485-4702-8a4e-a7a183d32191.png -> kartpostal/adaylar/fotogercek_B.png
+[2026-12-19T13:45:57] DOWNLOAD https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-8642-7c26-b02f-83d7c06696d1/3e9d52da-f8ff-4a3b-a8e3-7e6445793fd2.png -> kartpostal/adaylar/illustrasyon_B.png
+[2026-12-19T13:46:38] DOWNLOAD https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-855f-7cc6-8279-d71f07460fa5/de10abae-4650-4e42-be38-fce93f4192ae.png -> kartpostal/adaylar/fotogercek_A.png

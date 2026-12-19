@@ -1,0 +1,29 @@
+{
+  "zaman": "2026-12-19T13:42:52",
+  "bitis": "2026-12-19T13:45:56",
+  "model": "alibaba/qwen-image-3/text-to-image",
+  "prompt": "Soft isometric illustration, high aerial three-quarter view of a future school campus built as a perfectly circular village: concentric rings of low single-storey classroom pavilions with terracotta-red tiled roofs covered in solar panels, separated by ring-shaped gardens, orchards and vegetable plots, with eight straight radial tree-lined footpaths meeting at a round central plaza. In the centre of the plaza stands one huge ancient plane tree; thin streams of soft glowing green digital code and tiny light particles rise from its roots and branches like gentle rain flowing upward, linking the tree to every rooftop — a friendly artificial intelligence woven into nature. Children and teachers of many backgrounds learn outdoors with their hands: planting seedlings, woodworking at open-air workshop benches, playing violin and baglama in a small amphitheatre, tending beehives, reading under trees; a few translucent holographic panels float beside them showing leaves, DNA and constellations. Small pollinator drones fly among real bees and storks. On the outer ring: glass greenhouses, a pond with reeds, slender wind turbines, wheat fields and Anatolian steppe hills on the horizon. No cars, no logos, no text, no letters. Flat pastel shapes with gentle paper texture, sage green, cream and terracotta palette, clean vector-like children's-book postcard style, bright morning light, highly detailed, harmonious symmetrical composition.",
+  "prompt_dosyasi": "prompts/kartpostal_illustrasyon.txt",
+  "parametreler": {
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "seed": 2202
+  },
+  "referans_dosyalar": {},
+  "request_id": "01a28e8a-8642-7c26-b02f-83d7c06696d1",
+  "durum": "completed",
+  "yanit": {
+    "status": "completed",
+    "request_id": "01a28e8a-8642-7c26-b02f-83d7c06696d1",
+    "status_url": "https://api.higgsfield.ai/requests/01a28e8a-8642-7c26-b02f-83d7c06696d1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a28e8a-8642-7c26-b02f-83d7c06696d1/cancel",
+    "expires_at": "2026-12-26T13:45:40.255639+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-8642-7c26-b02f-83d7c06696d1/3e9d52da-f8ff-4a3b-a8e3-7e6445793fd2.png"
+      }
+    ]
+  },
+  "kaydedilen_dosya": "kartpostal/adaylar/illustrasyon_B.png",
+  "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e8a-8642-7c26-b02f-83d7c06696d1/3e9d52da-f8ff-4a3b-a8e3-7e6445793fd2.png"
+}
