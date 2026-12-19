@@ -1,0 +1,36 @@
+{
+  "zaman": "2026-12-19T15:37:33",
+  "bitis": "2026-12-19T15:38:35",
+  "model": "alibaba/qwen-image-3/edit",
+  "prompt": "Turn this illustration into a real photograph: an aerial drone photo of a real built school campus, keeping exactly the same layout, camera angle and every element in the same place — the ring-shaped main school building with terracotta tiled roof, solar panels and roof garden, the clock tower, the classrooms seen through open glass walls with pupils at desks, the library and laboratory, the round schoolyard with one tree and children playing, the outer ring of small pavilions, playground, sports court, beehives, compost and recycling bins, bicycles, two glass greenhouses, the pond with storks, wind turbines and wheat fields. Keep the thin glowing green light lines along the roofs and paths and the translucent holographic panels with leaf and DNA symbols. Real materials and textures: real roof tiles, real glass reflections, real plants, real children and teachers, natural morning sunlight with soft shadows. Photorealistic, cinematic, warm colors, soft light, ultra detailed. No text, no letters, no logos.",
+  "prompt_dosyasi": "prompts/kartpostal_okul_foto_edit.txt",
+  "parametreler": {
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "seed": 1101,
+    "image_urls": [
+      "https://d3snorpfx4xhv8.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/c1360818-097c-4211-8026-029b91cd56ee.png"
+    ]
+  },
+  "referans_dosyalar": {
+    "image_urls": [
+      "kartpostal/adaylar/okul_C.png"
+    ]
+  },
+  "request_id": "01a28ef3-864e-735b-8824-f603be60d4dc",
+  "durum": "completed",
+  "yanit": {
+    "status": "completed",
+    "request_id": "01a28ef3-864e-735b-8824-f603be60d4dc",
+    "status_url": "https://api.higgsfield.ai/requests/01a28ef3-864e-735b-8824-f603be60d4dc/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a28ef3-864e-735b-8824-f603be60d4dc/cancel",
+    "expires_at": "2026-12-26T15:38:25.191347+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28ef3-864e-735b-8824-f603be60d4dc/fbfd40aa-dadb-4ce9-9cd9-2b8246f5484c.png"
+      }
+    ]
+  },
+  "kaydedilen_dosya": "kartpostal/adaylar/okul_foto_edit_A.png",
+  "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28ef3-864e-735b-8824-f603be60d4dc/fbfd40aa-dadb-4ce9-9cd9-2b8246f5484c.png"
+}
