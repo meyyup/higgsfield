@@ -1,0 +1,29 @@
+{
+  "zaman": "2026-12-19T14:15:49",
+  "bitis": "2026-12-19T14:17:11",
+  "model": "alibaba/qwen-image-3/text-to-image",
+  "prompt": "Soft isometric illustration, aerial three-quarter view of a future school campus laid out as a circular village. The clear focus of the picture is the school itself: in the centre stands a large ring-shaped main school building, one storey, with a terracotta-red tiled roof covered in solar panels and a green roof garden, and with open glass walls so we can see inside the classrooms: rows of desks, pupils raising hands, a teacher at a board, a library with bookshelves, a science lab with microscopes, an art room with easels. A small bell tower with a clock rises above the main entrance, where pupils with backpacks arrive on foot and by bicycle; bicycle racks stand beside the door. Inside the ring is a round schoolyard where children play, with one modest tree and benches in the middle; thin threads of soft glowing green digital code run along the roof edges and footpaths like gentle light, and a few translucent holographic panels float in the classrooms and yard showing leaves, DNA and constellations — a friendly artificial intelligence helping teachers. Around the main building, a second concentric ring of small open-air classroom pavilions and workshops, connected by eight straight radial footpaths: a woodworking workshop, a music amphitheatre with violin and baglama, a vegetable garden where pupils plant seedlings, beehives, a zero-waste corner with wooden compost bins, recycling baskets and a bicycle repair bench, a small sports field and playground. On the outer edge: glass greenhouses, a pond with storks, slender wind turbines, wheat fields and Anatolian steppe hills. Many children and teachers of different backgrounds everywhere. The buildings and pupils fill most of the frame; trees are small and low. No cars, no logos, no text, no letters. Flat pastel shapes with gentle paper texture, sage green, cream and terracotta palette, children's-book postcard style, bright morning light, highly detailed, harmonious symmetrical composition.",
+  "prompt_dosyasi": "prompts/kartpostal_okul.txt",
+  "parametreler": {
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "seed": 1101
+  },
+  "referans_dosyalar": {},
+  "request_id": "01a28ea8-b06c-70c9-a091-95b6d355d376",
+  "durum": "completed",
+  "yanit": {
+    "status": "completed",
+    "request_id": "01a28ea8-b06c-70c9-a091-95b6d355d376",
+    "status_url": "https://api.higgsfield.ai/requests/01a28ea8-b06c-70c9-a091-95b6d355d376/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a28ea8-b06c-70c9-a091-95b6d355d376/cancel",
+    "expires_at": "2026-12-26T14:17:07.247393+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28ea8-b06c-70c9-a091-95b6d355d376/f2d007e6-623d-4fac-853f-8dc8c17f6677.png"
+      }
+    ]
+  },
+  "kaydedilen_dosya": "kartpostal/adaylar/okul_A.png",
+  "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28ea8-b06c-70c9-a091-95b6d355d376/f2d007e6-623d-4fac-853f-8dc8c17f6677.png"
+}

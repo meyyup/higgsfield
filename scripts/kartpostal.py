@@ -4,7 +4,7 @@ Kullanım: python3 scripts/kartpostal.py <girdi.png> <çıktı.png> [koyu]"""
 import sys
 from PIL import Image, ImageDraw, ImageFont
 
-TITLE = "The Circle of Learning · 2030"
+TITLE = "The Circle School · 2030"
 SUB = "Inspired by Türkiye's Village Institutes: learning by doing, people and nature at the centre."
 W, H, IMG_H = 1800, 1200, 1012
 src, dst = sys.argv[1], sys.argv[2]
