@@ -1,0 +1,36 @@
+{
+  "zaman": "2026-12-19T13:56:43",
+  "bitis": "2026-12-19T13:57:45",
+  "model": "alibaba/qwen-image-3/edit",
+  "prompt": "Keep the whole illustration exactly as it is: same style, same colours, same buildings, same central tree with rising green light, same children, holographic panels, greenhouses, pond, storks and bees. Change only the small orchard area on the left side between the red-roofed buildings and the vegetable garden, where one child stands among the fruit trees: turn it into a zero-waste corner. Add three wooden compost bins with dark soil and vegetable scraps, a child tipping a small bucket of kitchen scraps into a compost bin, and next to it an open-air repair bench where two children fix a bicycle and an old chair with hand tools, plus three small sorting baskets for paper, glass and metal. Same soft pastel paper-texture illustration style. No text, no letters, no logos.",
+  "prompt_dosyasi": "prompts/kartpostal_sifir_atik.txt",
+  "parametreler": {
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "seed": 1101,
+    "image_urls": [
+      "https://d3snorpfx4xhv8.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/8b740845-eee0-4552-be9b-a09864ec8d3c.png"
+    ]
+  },
+  "referans_dosyalar": {
+    "image_urls": [
+      "kartpostal/adaylar/illustrasyon_A.png"
+    ]
+  },
+  "request_id": "01a28e97-3233-7085-9535-a30c068afd1e",
+  "durum": "completed",
+  "yanit": {
+    "status": "completed",
+    "request_id": "01a28e97-3233-7085-9535-a30c068afd1e",
+    "status_url": "https://api.higgsfield.ai/requests/01a28e97-3233-7085-9535-a30c068afd1e/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a28e97-3233-7085-9535-a30c068afd1e/cancel",
+    "expires_at": "2026-12-26T13:57:41.991391+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e97-3233-7085-9535-a30c068afd1e/9de4a304-da6e-4857-8964-643bda04a821.png"
+      }
+    ]
+  },
+  "kaydedilen_dosya": "kartpostal/adaylar/sifir_atik_A.png",
+  "url": "https://d3u0tzju9qaucj.cloudfront.net/9e1794ef-8335-47cd-b055-5ef73e4a6853/01a28e97-3233-7085-9535-a30c068afd1e/9de4a304-da6e-4857-8964-643bda04a821.png"
+}

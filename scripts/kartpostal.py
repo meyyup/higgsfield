@@ -5,7 +5,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 TITLE = "The Circle of Learning · 2030"
-SUB = "An old dream with a new mind: people and nature at the centre."
+SUB = "Inspired by Türkiye's Village Institutes: learning by doing, people and nature at the centre."
 W, H, IMG_H = 1800, 1200, 1012
 src, dst = sys.argv[1], sys.argv[2]
 dark = len(sys.argv) > 3
